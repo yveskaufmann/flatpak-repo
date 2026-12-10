@@ -23,7 +23,7 @@ permissions:
 
 jobs:
   import-flatpak-bundle:
-    if: github.actor == 'yveskaufmann'
+    if: github.actor == 'yveskaufmann' || github.triggering_actor == 'yveskaufmann-ci-dispatcher[bot]'
     runs-on: ubuntu-latest
     environment: flatpak-repository
     steps:
